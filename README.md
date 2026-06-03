@@ -1,16 +1,8 @@
-# resilia
+Resilia est une application Flutter de suivi d’habitudes et de tâches quotidiennes. Le code montre
+une application mobile multi-écrans permettant à l’utilisateur de créer des domaines d’activité,
+d’ajouter des tâches associées à ces domaines, de suivre leur réalisation quotidienne, de
+visualiser des pourcentages de progression et de sauvegarder localement les données. 
+Fichiers principaux : lib/main.dart, lib/app.dart, lib/models/screens/home_screen.dart,
+lib/models/screens/todo_screen.dart, lib/models/screens/stats_screen.dart,
+lib/services/storage_service.dart.
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
